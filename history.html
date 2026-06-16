@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>History — Cube Timer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-950 text-gray-100 min-h-screen flex flex-col">
+
+    <nav class="flex gap-6 px-8 py-4 bg-gray-900 border-b border-gray-800">
+      <a href="index.html" class="text-sm font-medium text-gray-400 hover:text-yellow-400 transition-colors">Timer</a>
+      <a href="history.html" class="text-sm font-medium text-white hover:text-yellow-400 transition-colors">History</a>
+    </nav>
+
+    <main class="flex flex-col gap-6 px-6 py-10 max-w-4xl mx-auto w-full">
+
+      <div id="history-header" class="flex items-center justify-between">
+        <h1 class="text-2xl font-bold tracking-tight">Solve History</h1>
+        <button id="clear-history-btn" class="px-4 py-2 text-sm bg-red-900 hover:bg-red-800 text-red-200 rounded-lg border border-red-800 transition-colors">Clear All</button>
+      </div>
+
+      <table id="history-table" class="w-full text-sm border-collapse">
+        <thead>
+          <tr class="text-left text-gray-500 uppercase text-xs tracking-widest border-b border-gray-800">
+            <th class="pb-3 pr-4">#</th>
+            <th class="pb-3 pr-4">Time</th>
+            <th class="pb-3 pr-4">Scramble</th>
+            <th class="pb-3 pr-4">Date</th>
+            <th class="pb-3">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="history-body" class="divide-y divide-gray-800">
+        </tbody>
+      </table>
+
+      <p id="empty-state" class="text-center text-gray-600 py-16">No solves yet. Go set some times!</p>
+
+    </main>
+
+    <script src="history.js"></script>
+  </body>
+</html>

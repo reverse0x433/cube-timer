@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cube Timer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-950 text-gray-100 min-h-screen flex flex-col">
+
+    <nav class="flex gap-6 px-8 py-4 bg-gray-900 border-b border-gray-800">
+      <a href="index.html" class="text-sm font-medium text-white hover:text-yellow-400 transition-colors">Timer</a>
+      <a href="history.html" class="text-sm font-medium text-gray-400 hover:text-yellow-400 transition-colors">History</a>
+    </nav>
+
+    <main class="flex flex-col items-center gap-10 px-4 py-12 flex-1">
+
+      <section id="scramble-section" class="w-full max-w-2xl text-center transition-opacity duration-300">
+        <p id="scramble-display" class="text-lg font-mono tracking-widest text-yellow-300 leading-relaxed mb-4">-</p>
+        <button id="new-scramble-btn" class="px-4 py-2 text-sm bg-gray-800 hover:bg-gray-700 rounded-lg border border-gray-700 transition-colors">New Scramble</button>
+      </section>
+
+      <section id="timer-section" class="flex flex-col items-center gap-6">
+        <div id="timer-display" class="text-8xl font-mono font-bold tabular-nums tracking-tight text-white">0.0</div>
+        <div id="timer-controls" class="flex gap-4">
+          <button id="start-btn" class="px-8 py-3 bg-yellow-400 hover:bg-yellow-300 text-gray-950 font-semibold rounded-xl text-sm transition-colors">Start</button>
+          <button id="reset-btn" class="px-8 py-3 bg-gray-800 hover:bg-gray-700 text-gray-100 font-semibold rounded-xl text-sm border border-gray-700 transition-colors">Reset</button>
+        </div>
+      </section>
+
+      <section id="stats-section" class="flex gap-8 transition-opacity duration-300">
+        <div id="ao5" class="flex flex-col items-center gap-1 bg-gray-900 px-6 py-4 rounded-xl border border-gray-800">
+          <span class="text-xs text-gray-500 uppercase tracking-widest">ao5</span>
+          <span id="ao5-value" class="text-2xl font-mono font-semibold text-white">-</span>
+        </div>
+        <div id="ao12" class="flex flex-col items-center gap-1 bg-gray-900 px-6 py-4 rounded-xl border border-gray-800">
+          <span class="text-xs text-gray-500 uppercase tracking-widest">ao12</span>
+          <span id="ao12-value" class="text-2xl font-mono font-semibold text-white">-</span>
+        </div>
+        <div id="mean" class="flex flex-col items-center gap-1 bg-gray-900 px-6 py-4 rounded-xl border border-gray-800">
+          <span class="text-xs text-gray-500 uppercase tracking-widest">Mean</span>
+          <span id="mean-value" class="text-2xl font-mono font-semibold text-white">-</span>
+        </div>
+      </section>
+
+    </main>
+
+    <script type="module" src="timer.js"></script>
+  </body>
+</html>
